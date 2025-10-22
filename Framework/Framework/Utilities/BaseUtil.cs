@@ -4,10 +4,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Framework.Actions
+namespace Framework.Utilities
 {
-    internal class login
+    internal class BaseUtil
     {
-       
     }
 }

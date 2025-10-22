@@ -1,3 +1,4 @@
+using Framework.Utilities;
 using OpenQA.Selenium;
 using OpenQA.Selenium.Chrome;
 using Reqnroll;
@@ -13,7 +14,7 @@ namespace Framework.Steps
         public void BeforeScenario()
         {
             driver=new ChromeDriver();
-            driver.Navigate().GoToUrl("https://www.saucedemo.com/v1/");
+            driver.Navigate().GoToUrl(ConfigReader.BaseUrl);
             driver.Manage().Window.Maximize();
         }
 

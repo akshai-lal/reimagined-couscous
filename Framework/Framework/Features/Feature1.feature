@@ -1,12 +1,8 @@
-﻿Feature: Login functionality
+﻿Feature: Add to cart
 
-A short summary of the feature
 
-Scenario: login funcationality
-	Given User is logged in to the application with "<username" and "<password>"
+
+Scenario: Add to cart
+	Given User is logged in to the application
 	When Clicks on Add to cart on Sauce Labs Backpack item
 	Then Verify that count is displayed near the cart icon
-
-	Examples:
-	| Username | password |
-	|standard_user|secret_sauce|
